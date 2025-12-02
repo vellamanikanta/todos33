@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.todo-heading{
+    font-family:"roboto";
+    font-size:30px;
+    font-weight:500;
+    text-align:center;
+}
+.create-heading{
+    font-family:"roboto";
+    font-weight:bold;
+    font-size:25px;
+
+}
+.sub-style{
+    font-weight:500;
+}
+.input{
+    width:100%;
+    height:50px;
+    font-family:"roboto";
+    border-radius:10px;
+    padding:10px;
+    border-width:1px;
+
+}
+.list-style{
+    font-family:"roboto";
+    list-style-type:none;
+    padding:0px;
+    margin:0px;
+}
+.input-style{
+    height:20px;
+    width:20px;
+    margin-top:8px;
+}
+.todo-container{
+    width:100%;
+    border-width:7px;
+    border-color:blue;
+    background-color: rgb(103, 159, 159);
+    border-style:solid;
+    border-right:none;
+    border-bottom:none;
+    border-top:none;
+    padding-top:6px;
+    border-radius:10px;
+    height:40px;
+   
+   margin-bottom:10px;
+    padding-left:16px;
+    margin-left:10px;
+}
+.label-style{
+    width:70%;
+    color:white;
+}
+.delete-icon{
+    padding-top:5px;
+    text-align:right;
+    
+    width:18%;
+    
+}
+.checked{
+    text-decoration: line-through;
+    color:red;
+}
